@@ -1,0 +1,17 @@
+# Framework para API
+fastapi==0.115.0
+
+# Servidor ASGI (roda o FastAPI)
+uvicorn[standard]==0.30.6
+
+# Requisições HTTP (para coletar headers, SSL, etc.)
+httpx==0.27.2
+
+# Parsing e manipulação de HTML (caso precise inspecionar páginas)
+beautifulsoup4==4.12.3
+
+# Validação de dados e schemas (FastAPI usa pydantic por baixo)
+pydantic==2.9.2
+
+# Testes
+pytest==8.3.2
